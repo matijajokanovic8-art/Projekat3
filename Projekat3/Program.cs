@@ -16,6 +16,7 @@ namespace Projekat3
             int zbir = a + b;
 
             Console.WriteLine($"Zbir brojeva {a} i {b} je: {zbir}");
+            Console.WriteLine("Zbir je dobar");
         }
     }
 }
