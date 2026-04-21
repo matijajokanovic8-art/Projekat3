@@ -19,6 +19,7 @@ namespace Projekat3
             Console.WriteLine("Zbir je dobar");
             Console.WriteLine("Matija");
             Console.WriteLine("Ana");
+            Console.WriteLine("Pozdrav");
         }
     }
 }
